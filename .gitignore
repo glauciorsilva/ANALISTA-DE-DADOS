@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Ambiente virtual (venv) ---
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Dados ---
+# Os CSVs podem ser grandes e podem ser baixados de novo a qualquer momento,
+# então não vão para o GitHub. As pastas ficam (por causa do .gitkeep).
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.zip
+
+# --- Editor e sistema ---
+.vscode/
+.DS_Store
+Thumbs.db
